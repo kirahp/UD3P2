@@ -1,6 +1,5 @@
 <<<<<<< HEAD
 Cambio misma linea desde master
-
-=======
 Cambio en la misma linea
+Cambio desde GitHub
 >>>>>>> Rama_Kira
