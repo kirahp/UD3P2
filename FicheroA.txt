@@ -1,0 +1,2 @@
+Cambios en el mismo archivo desde Master
+Cambios en el mismo archivo desde Rama_Kira
