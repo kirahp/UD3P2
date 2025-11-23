@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 Cambio misma linea desde master
 
+=======
+Cambio en la misma linea
+>>>>>>> Rama_Kira

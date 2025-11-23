@@ -2,4 +2,8 @@
 Modificación en la rama secundaria
 Segundo cambio desde Master
 Segundo cambio desde Rama_Kira
+<<<<<<< HEAD
+>>>>>>> Rama_Kira
+=======
+Tercer cambio la misma linea
 >>>>>>> Rama_Kira
