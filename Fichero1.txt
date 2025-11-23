@@ -1,2 +1,5 @@
+<<<<<<< HEAD
 Modificación en la rama secundaria
 Segundo cambio desde Master
+Segundo cambio desde Rama_Kira
+>>>>>>> Rama_Kira
